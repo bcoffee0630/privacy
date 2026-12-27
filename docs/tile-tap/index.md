@@ -1,11 +1,8 @@
 ---
 layout: default
 product: "Tile Tap"
+effective: "2026-12-28"
 ---
-
-# Tile Tap Privacy Policy
-
-Effective December 28, 2026
 
 Bcoffee develops Tile Tap for Android. You can play without creating a game account. Your progress stays on your device unless your operating system backs it up or transfers it. The game connects to Google and Unity for ads, purchases and service diagnostics.
 

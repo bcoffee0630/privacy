@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.product %}{{ page.product | escape }} Privacy Policy · Bcoffee{% else %}{{ site.title | escape }}{% endif %}</title>
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}?v={{ site.github.build_revision }}">
+</head>
+<body>
+  {% if page.product %}
+    <main class="policy">
+      <header>
+        <a class="index-link" href="{{ '/' | relative_url }}">All policies</a>
+        <p class="byline">
+          <span>By Bcoffee</span>
+          <time datetime="{{ page.effective }}">Effective {{ page.effective | date: "%B %-d, %Y" }}</time>
+        </p>
+        <h1 id="{{ page.product | append: ' Privacy Policy' | slugify }}"><span>{{ page.product | escape }}</span> Privacy Policy</h1>
+      </header>
+      {{ content }}
+      <footer><a class="index-link" href="{{ '/' | relative_url }}">All policies</a></footer>
+    </main>
+  {% else %}
+    {{ content }}
+  {% endif %}
+</body>
+</html>

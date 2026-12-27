@@ -1,9 +1,8 @@
 ---
 layout: default
 product: "2048"
+effective: "2023-07-09"
 ---
-
-# 2048 Privacy Policy
 
 Bcoffee built the 2048 app as a Commercial app. This SERVICE is provided by Bcoffee and is intended for use as is.
 
@@ -60,8 +59,6 @@ These Services do not address anyone under the age of 13. I do not knowingly col
 ## Changes to This Privacy Policy
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
-
-This policy is effective as of 2023-07-09
 
 ## Contact Us
 

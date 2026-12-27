@@ -5,6 +5,7 @@
 | 產品 | 公開網址 | 政策原文 |
 | --- | --- | --- |
 | 2048 | https://bcoffee0630.github.io/privacy/2048/ | [編輯來源](docs/2048/index.md) |
+| Tile Tap | https://bcoffee0630.github.io/privacy/tile-tap/ | [編輯來源](docs/tile-tap/index.md) |
 
 ## 更新政策
 

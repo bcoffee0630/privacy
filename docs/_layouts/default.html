@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.product %}{{ page.product | escape }} Privacy Policy{% else %}Privacy Policies{% endif %} · Bcoffee</title>
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head>
+<body>
+  <header>
+    <strong>Bcoffee</strong>
+    {% if page.product %}<a href="{{ '/' | relative_url }}">All policies</a>{% endif %}
+  </header>
+  <main>
+    {% if page.product %}<p class="product">{{ page.product | escape }}</p>{% endif %}
+    {{ content }}
+  </main>
+</body>
+</html>

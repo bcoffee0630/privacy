@@ -1,0 +1,16 @@
+---
+layout: default
+---
+
+<h1>Privacy Policies</h1>
+<ul class="products">
+  {% assign policies = site.pages | where_exp: "p", "p.product" | sort: "product" %}
+  {% for policy in policies %}
+    <li>
+      <a href="{{ policy.url | relative_url }}">
+        {{ policy.product | escape }}
+        <span aria-hidden="true">→</span>
+      </a>
+    </li>
+  {% endfor %}
+</ul>

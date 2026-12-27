@@ -3,7 +3,7 @@ layout: default
 product: "Tile Tap"
 ---
 
-# Privacy Policy
+# Tile Tap Privacy Policy
 
 Effective December 28, 2026
 

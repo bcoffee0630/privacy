@@ -3,7 +3,7 @@ layout: default
 product: "2048"
 ---
 
-# Privacy Policy
+# 2048 Privacy Policy
 
 Bcoffee built the 2048 app as a Commercial app. This SERVICE is provided by Bcoffee and is intended for use as is.
 

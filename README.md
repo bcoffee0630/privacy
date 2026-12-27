@@ -11,7 +11,7 @@
 
 修改對應的 `index.md`，核對條款、生效日期和聯絡方式。合併至 `main` 後，GitHub Pages 會從 `/docs` 自動發布。部署完成後，以未登入的瀏覽器檢查該產品的公開網址。
 
-請保留已公開的倉庫名稱與資料夾名稱，避免既有的商店連結失效。產品更名時可修改 `product` 與內文。
+請保留已公開的倉庫名稱與資料夾名稱，避免既有的商店連結失效。產品更名時可修改 `product`、標題與內文。
 
 ## 新增產品
 
@@ -25,5 +25,5 @@ layout: default
 product: "Example App"
 ---
 
-# Privacy Policy
+# Example App Privacy Policy
 ```

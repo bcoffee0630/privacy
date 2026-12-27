@@ -1,16 +1,12 @@
 ---
 layout: default
+title: Bcoffee Privacy Policies
 ---
 
-<h1>Privacy Policies</h1>
-<ul class="products">
+<h1>{{ site.title | escape }}</h1>
+<ul>
   {% assign policies = site.pages | where_exp: "p", "p.product" | sort: "product" %}
   {% for policy in policies %}
-    <li>
-      <a href="{{ policy.url | relative_url }}">
-        {{ policy.product | escape }}
-        <span aria-hidden="true">→</span>
-      </a>
-    </li>
+    <li><a href="{{ policy.url | relative_url }}">{{ policy.product | escape }}</a></li>
   {% endfor %}
 </ul>

@@ -66,7 +66,7 @@ a:focus-visible { outline: 2px solid; outline-offset: 4px; }
   border-bottom: 4px double;
   text-align: center;
   font-size: clamp(2.125rem, 9.25vw, 3.625rem);
-  font-weight: 650;
+  font-weight: 480;
   letter-spacing: -.035em;
   line-height: 1.05;
 }
@@ -98,7 +98,7 @@ a:focus-visible { outline: 2px solid; outline-offset: 4px; }
 .contents a { text-decoration: none; }
 .contents h2 {
   font-size: clamp(1.375rem, 4.2vw, 1.625rem);
-  font-weight: 650;
+  font-weight: 500;
   letter-spacing: -.025em;
   line-height: 1.2;
 }

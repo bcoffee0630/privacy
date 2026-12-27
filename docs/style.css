@@ -1,11 +1,4 @@
 @font-face {
-  font-family: Quicksand;
-  src: url("fonts/quicksand.woff2") format("woff2");
-  font-weight: 300 700;
-  font-display: swap;
-}
-
-@font-face {
   font-family: Aleo;
   src: url("fonts/aleo.woff2") format("woff2");
   font-weight: 100 900;
@@ -19,7 +12,6 @@
   --muted: #55575c;
   --accent: #81541f;
   --serif: Aleo, Georgia, serif;
-  --sans: Quicksand, "Avenir Next", sans-serif;
 }
 
 @media screen and (prefers-color-scheme: dark) {
@@ -35,7 +27,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font: 450 1rem/1.4 var(--sans);
+  font: 450 1rem/1.4 var(--serif);
 }
 
 main {
@@ -131,13 +123,12 @@ a:focus-visible { outline: 2px solid; outline-offset: 4px; }
   width: 2.5rem;
   margin-left: -2.5rem;
   color: var(--muted);
-  font: 450 .92rem/1 var(--sans);
+  font: 450 .92rem/1 var(--serif);
   letter-spacing: .03em;
 }
 
 .contents li a::before {
   content: counter(list-item, decimal-leading-zero) ".";
-  font-family: var(--serif);
   font-variant-numeric: tabular-nums;
 }
 
@@ -152,7 +143,7 @@ a:focus-visible { outline: 2px solid; outline-offset: 4px; }
 .index-link {
   display: inline-block;
   text-transform: uppercase;
-  font: 700 .8125rem/1.5 var(--sans);
+  font: 700 .8125rem/1.5 var(--serif);
   letter-spacing: .28em;
   text-decoration: none;
 }
@@ -162,7 +153,7 @@ a:focus-visible { outline: 2px solid; outline-offset: 4px; }
   flex-wrap: wrap;
   gap: .25rem 1.25rem;
   margin-top: .7rem;
-  font: 575 .9375rem/1.45 var(--sans);
+  font: 575 .9375rem/1.45 var(--serif);
 }
 
 .byline time { color: var(--muted); }
@@ -180,7 +171,7 @@ a:focus-visible { outline: 2px solid; outline-offset: 4px; }
 .policy h2 {
   margin: 2.3em 0 .7em;
   scroll-margin-top: 2rem;
-  font: 575 clamp(1.4rem, 3vw, 1.75rem)/1.2 var(--sans);
+  font: 575 clamp(1.4rem, 3vw, 1.75rem)/1.2 var(--serif);
   counter-increment: chapter;
 }
 
